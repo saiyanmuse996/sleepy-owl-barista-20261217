@@ -1,4 +1,4 @@
-"""First latte of the morning, poured by an owl who is barely awake."""
+"""First latte of the morning: a sleepy owl, a heart leaning sideways."""
 
 import os
 import shutil
